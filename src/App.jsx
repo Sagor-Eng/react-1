@@ -1,11 +1,12 @@
+import Button from './components/Button'
 
 function App() {
-
   return (
- <>
- <h1>Hello React</h1>
- <p>I Am Sagor Hossen</p>
- </>
+    <>
+      <Button btnTxt={"About Me"} />
+      <Button btnTxt={"Contact Me"} />
+      <Button className={"underline border border-amber-500"} btnTxt={"My Service"} />
+    </>
   )
 }
 
